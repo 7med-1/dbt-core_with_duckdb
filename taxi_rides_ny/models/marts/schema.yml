@@ -1,0 +1,27 @@
+models:
+  - name: dim_vendors
+    description: "Cleaned and transformed NYC taxi trip records"
+
+    config:
+      materialized: table
+      unique_key: tripid
+
+    columns:
+      - name: tripid
+        description: "Unique identifier for each taxi trip"
+
+      - name: pickup_datetime
+        description: "Trip pickup timestamp"
+
+      - name: dropoff_datetime
+        description: "Trip dropoff timestamp"
+
+      - name: passenger_count
+        description: "Number of passengers"
+
+      - name: trip_distance
+        description: "Distance traveled in miles"
+
+      - name: fare_amount
+        description: "Total fare amount"
+

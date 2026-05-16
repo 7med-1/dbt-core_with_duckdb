@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw_data
+    description: "Raw data sources"
+    database: taxi_rides_ny
+    schema: prod
+    tables: 
+      - name: yellow_tripdata
+        description: "Raw yellow data "
+        
+      - name: green_tripdata
+        description: "Raw green data "
+
+

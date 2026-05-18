@@ -12,4 +12,7 @@ sources:
       - name: green_tripdata
         description: "Raw green data "
 
+      - name: fhv_tripdata
+        description: "Raw fhv data"
+
 

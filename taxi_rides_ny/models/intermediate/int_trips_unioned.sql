@@ -1,8 +1,8 @@
 with green_data as (
-    select * from {{ ref('stg_green_tripdata') }}
+    select 'green' as service_type, * from {{ ref('stg_green_tripdata') }}
 ),
 yellow_data as (
-    select * from {{ ref('stg_yellow_tripdata') }}
+    select 'yellow' as service_type, * from {{ ref('stg_yellow_tripdata') }}
 ),
 
 trips_unioned as (
@@ -11,4 +11,4 @@ trips_unioned as (
     select * from yellow_data
 )
 
-select distinct vendor_id from trips_unioned
+select * from trips_unioned
